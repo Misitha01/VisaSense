@@ -1,0 +1,28 @@
+{
+  "USA": {
+    "study": [
+      "Valid passport",
+      "University admission letter",
+      "I-20 form",
+      "Proof of funds",
+      "Academic transcripts",
+      "English proficiency test scores"
+    ],
+    "work": [
+      "Valid passport",
+      "Job offer letter",
+      "Work petition approval",
+      "Educational certificates",
+      "Experience letters"
+    ]
+  },
+  "UK": {
+    "study": [
+      "Valid passport",
+      "CAS letter",
+      "Proof of funds",
+      "TB test certificate",
+      "Academic documents"
+    ]
+  }
+}
